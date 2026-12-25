@@ -10,7 +10,7 @@
 ---
 
 ### 👨‍💻 About Me:
-- 💻 Specializing in **Java, Spring Boot, Databases**
+- 💻 Specializing in **Java, Spring Boot, Databases, Cloud**
 - 💬 Feel free to reach out for any discussions on **Software Development, Backend Engineering**
 - 📫 You can contact me at **artindervishi1@gmail.com**
 
